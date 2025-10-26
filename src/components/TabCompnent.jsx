@@ -1,5 +1,5 @@
 import React, {useState} from 'react';
-import {tabContent} from '../utils/constant';
+import {tabContent} from '../utils/constant.js';
 
 
 export default function TabCompnent() {

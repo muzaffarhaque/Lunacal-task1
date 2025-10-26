@@ -2,7 +2,7 @@ import React, { useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Plus } from "lucide-react";
 import questionMark from "../assets/images/question-mark.png";
 import draggerIcon from "../assets/images/dragger-icon.png";
-import { imagesVar } from "../utils/constant";
+import { imagesVar } from "../utils/constant.js";
 
 export default function ImageSlider() {
   const scrollRef = useRef(null);
