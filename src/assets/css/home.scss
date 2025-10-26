@@ -1,0 +1,277 @@
+.main-home-section {
+    padding: clamp(1rem, 5vw, 24px) 0;
+
+}
+.section-frame {
+    background: linear-gradient(180deg, #373E44 -100%, #191B1F 100%);
+    border-radius: 16px;
+    box-shadow: 10px 10px 40px 10px #00000080;
+
+    min-height: 80vh;
+    display: flex;
+    align-items: stretch;
+    gap: clamp(1rem, 2vw, 57px);
+    padding: clamp(2rem, 4vh, 98px) clamp(1rem, 7vw, 86px) clamp(2rem, 4vh, 98px) clamp(1rem, 2vw, 29px);
+    .left-box {
+        border: 1px solid #96BEE7;
+        background: #616161D1;
+        border-radius: 27px;
+        width: clamp(8rem,45% , 836px);
+    }
+}
+
+.right-box {
+    width: 54%;
+    .top-box {
+        background: #363C43;
+        border-radius: 18px;
+        box-shadow: 5.67px 5.67px 3.78px 0 #00000066;
+        padding: 23px 13px;
+        width: 100%;
+        display: flex;
+        align-items: stretch;
+        gap: 17px;
+        .first-cole {
+
+            .question_mark {
+                width: 24px;
+                height: 24px;
+                border-radius: 50%;
+            }
+            .dragger_ion {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                height: 100%;
+                cursor: grab;
+            }
+        }
+        .second-col {
+            width: 100%;
+        }
+    }
+}
+.bottom-box{
+    margin-top: 30px;
+}
+.tab-header {
+    box-shadow: 0 4.96px 12.4px 2.48px #00000040 inset;
+    border-radius: 23.4px;
+    background: #171717;
+    display: flex;
+    align-items: center;
+    margin-bottom: 35px;
+    margin-right: 20px;
+    overflow: auto;
+    .tab-item {
+        color: #A3ADB2;
+        height: 49px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 33.33%;
+        min-width: 140px;
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+        background-position: right bottom;
+        border-radius: 40px;
+        &:hover {
+            color: white;
+            background: linear-gradient(to right, #2A2D33 0%, #2A2D33 50%, transparent 50%);
+            background-position: left bottom;
+            background-size: 200% 100%;
+            transition: all 0.4s ease;
+        }
+    }
+    .active {
+        color: white;
+        background-color: #485B71;
+        &:hover {
+            color: white;
+            background-position: unset;
+            background: #485B71;
+            background-size: unset;
+        }
+    }
+
+}
+.tab-active-description {
+    height: 175px;
+    overflow: auto;
+    padding-right: 20px;
+    &::-webkit-scrollbar {
+        width: 8px;
+    }
+    &::-webkit-scrollbar-thumb {
+        background: linear-gradient(177.32deg, #888989 5.6%, #4A4E54 93.28%);
+        border-radius: 4px;
+    }
+    &::-webkit-scrollbar-track {
+        background-color: transparent;
+    }
+    P {
+        color: #969696;
+        font-weight: 400;
+        margin-bottom: 0;
+
+    }
+}
+// ==============================================
+
+.slider-wrapper {
+    background: #363C43;
+    border-radius: 18px;
+    padding-right: 30px;
+    width: calc(100% - 34px);
+}
+
+.slider-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.left-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+.right-controls {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.5rem, 2vw, 66px);
+}
+
+.tab-btn {
+    background: transparent;
+    color: #a3adb2;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(104.5599365234375px);
+}
+
+.tab-btn.active {
+    background: #0f1115;
+    color: #fff;
+    box-shadow: 0 4px 10px 2px #00000040 inset;
+    height: 62px;
+    font-size: 20px;
+    width: clamp(6rem, 15vw, 149px);
+    border-radius: 16px;
+}
+
+.add-btn {
+    background: #2a2d33;
+    color: #fff;
+    padding: 8px 26px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.3s ease;
+    box-shadow: 0 3.26px 3.26px 0 #FFFFFF26 inset, 0 0 48.91px 0 #FFFFFF0D inset, 9px 10px 7.1px 0 #00000066, -0.5px -0.5px 6.9px 0 #FFFFFF40;
+    font-size: 12px;
+    height: 46px;
+
+}
+.add-btn:hover {
+    background: #3b3f46;
+}
+
+.nav-btns {
+    display: flex;
+    gap: 10px;
+    margin-left: 12px;
+}
+
+.nav-btns button {
+    background: #2a2d33;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.nav-btns button:hover {
+    background: #3b3f46;
+}
+
+.image-scroll-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 16px;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+.image-scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.image-card {
+    min-width: 210px;
+    height: 200px;
+    width: 210px;
+    border-radius: 29px;
+    overflow: hidden;
+    background: #2a2d33;
+    flex-shrink: 0;
+    transform: scale(.9);
+    transition: transform 0.3s ease;
+    &:hover{
+        transform: scale(1);
+    }
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+// ==================================================
+@media (max-width: 900px) {
+    .section-frame {
+        flex-direction: column;
+        height: auto;
+        padding: clamp(1rem, 4vh, 50px) clamp(1rem, 7vw, 86px) clamp(2rem, 4vh, 98px) clamp(1rem, 2vw, 29px);
+        .left-box,
+        .right-box {
+            width: 100%;
+        }
+    }
+    .right-controls,
+    .slider-header{
+        flex-wrap: wrap;
+    }
+    .tab-btn.active{display: none;}
+    .add-btn{
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+    .nav-btns{
+        display: flex;
+        justify-content:space-between;
+        width: 100%;
+    }
+    .section-frame{
+        padding-right: clamp(1rem, 2vw, 29px);
+    }
+    .slider-wrapper{padding-right: 10px;}
+.tab-header{width: calc(100% - 50px);}
+}
